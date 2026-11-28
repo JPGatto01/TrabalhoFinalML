@@ -1,0 +1,12 @@
+# ambiente virtual e arquivos do sistema
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+
+# dados do Kaggle (o enunciado pede para não enviar)
+dados/
+
+# arquivos grandes gerados pelo código (podem ser recriados)
+saida/*.csv
+submissions/

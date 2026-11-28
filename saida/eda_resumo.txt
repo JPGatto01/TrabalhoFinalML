@@ -1,0 +1,68 @@
+== Dimensões ==
+treino: (25010, 11) | teste: (1000000, 11)
+colunas do treino: ['S1', 'C1', 'S2', 'C2', 'S3', 'C3', 'S4', 'C4', 'S5', 'C5', 'hand']
+
+== Tipos ==
+ int64    11
+
+== Valores ausentes (treino/teste) == 0 / 0
+Duplicatas exatas (sem id) no treino: 2
+
+== Domínios ==
+naipes (S*): [1, 2, 3, 4] | ranks (C*): [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]
+valores fora do domínio: False
+
+== Distribuição da variável-alvo (hand) ==
+               classe      n       %
+hand                               
+0               Nada  12493  49.952
+1             Um par  10599  42.379
+2         Dois pares   1206   4.822
+3             Trinca    513   2.051
+4          Sequência     93   0.372
+5              Flush     54   0.216
+6         Full house     36   0.144
+7             Quadra      6   0.024
+8     Straight flush      5   0.020
+9        Royal flush      5   0.020
+Baseline 'classe majoritária' (acurácia): 0.4995
+
+== |correlação| das colunas BRUTAS com o alvo (máx) == 0.0102 -> colunas brutas quase não informam sozinhas; a classe depende de PADRÕES entre cartas.
+
+== Sanidade: classe x (is_flush, is_straight) ==
+ is_flush         0       1   
+is_straight      0   1   0  1
+hand                         
+0            12493   0   0  0
+1            10599   0   0  0
+2             1206   0   0  0
+3              513   0   0  0
+4                0  93   0  0
+5                0   0  54  0
+6               36   0   0  0
+7                6   0   0  0
+8                0   0   0  5
+9                0   0   0  5
+
+== Atributos derivados: média por classe ==
+      n_distinct_ranks  max_same_rank  n_pairs  is_flush  is_straight
+hand                                                                 
+0                  5.0            1.0      0.0       0.0          0.0
+1                  4.0            2.0      1.0       0.0          0.0
+2                  3.0            2.0      2.0       0.0          0.0
+3                  3.0            3.0      0.0       0.0          0.0
+4                  5.0            1.0      0.0       0.0          1.0
+5                  5.0            1.0      0.0       1.0          0.0
+6                  2.0            3.0      1.0       0.0          0.0
+7                  2.0            4.0      0.0       0.0          0.0
+8                  5.0            1.0      0.0       1.0          1.0
+9                  5.0            1.0      0.0       1.0          1.0
+
+== Folds: tamanho e classes raras por fold ==
+         n  raras
+fold             
+0     5002      3
+1     5002      3
+2     5002      3
+3     5002      3
+4     5002      4
