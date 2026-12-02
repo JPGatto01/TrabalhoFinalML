@@ -85,11 +85,6 @@ Os notebooks leem `../saida/train_prep.csv` e `../saida/test_prep.csv`, por isso
 
 Cada célula mostra **validação cruzada / Kaggle**. A análise completa está no relatório.
 
-## Links
-
-- Relatório: [link ou `ML_Kaggle_Gatto_Rosa.pdf`]
-- Vídeo de apresentação: [link]
-
 ## Créditos e uso de IA
 
 O Claude (Anthropic) foi usado como apoio na codificação e na elaboração do relatório; os detalhes estão no Apêndice C do relatório. Nenhum notebook público do Kaggle foi utilizado.
