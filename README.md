@@ -1,3 +1,5 @@
+# Link Video de Apresentação - https://drive.google.com/file/d/1-TlHHMBFnBBw-jAnBBQpq28NxNJ0GsRv/view?usp=sharing
+
 # Poker Rule Induction — Trabalho Prático de Machine Learning (UPF)
 
 Comparação de três técnicas de aprendizado supervisionado — **regressão logística**, **floresta aleatória** e **rede neural (MLP)** — no desafio [Poker Rule Induction](https://www.kaggle.com/c/poker-rule-induction) do Kaggle, em três representações das cartas (crua, intermediária e completa).
